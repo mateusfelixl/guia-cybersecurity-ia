@@ -33,5 +33,5 @@ A IA identificou e definiu os seguintes pilares:
 O uso do NotebookLM permitiu transformar documentos e vídeos em um "mentor" interativo. A capacidade da ferramenta de cruzar informações entre diferentes fontes facilitou a criação de resumos que conectam a teoria à prática.
 
 ---
-🔗 **Link para o Notebook (Acesso restrito ao autor):** [https://notebooklm.google.com/notebook/c57284ec-7cd0-46c2-b246-4d89a8d1e359?authuser=1]
+🔗 **Link para o Notebook:** [https://notebooklm.google.com/notebook/c57284ec-7cd0-46c2-b246-4d89a8d1e359?authuser=1]
 *Nota: Este repositório serve como evidência de execução do desafio, documentando os prompts e outputs gerados.*
